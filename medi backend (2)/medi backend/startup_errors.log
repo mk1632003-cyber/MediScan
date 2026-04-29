@@ -1,0 +1,59 @@
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on 'localhost' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (1932, "Table 'mediscan_db.users' doesn't exist in engine")
+[SQL: DESCRIBE `mediscan_db`.`users`]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (1932, "Table 'mediscan_db.users' doesn't exist in engine")
+[SQL: DESCRIBE `mediscan_db`.`users`]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (1932, "Table 'mediscan_db.users' doesn't exist in engine")
+[SQL: DESCRIBE `mediscan_db`.`users`]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (1813, "Tablespace for table '`mediscan_db`.`users`' exists. Please DISCARD the tablespace before IMPORT")
+[SQL: 
+CREATE TABLE users (
+	id INTEGER NOT NULL AUTO_INCREMENT, 
+	name VARCHAR(100) NOT NULL, 
+	email VARCHAR(150) NOT NULL, 
+	password_hash VARCHAR(255) NOT NULL, 
+	phone VARCHAR(20), 
+	role VARCHAR(20) NOT NULL, 
+	created_at DATETIME DEFAULT now(), 
+	PRIMARY KEY (id)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (1813, "Tablespace for table '`mediscan_db`.`users`' exists. Please DISCARD the tablespace before IMPORT")
+[SQL: 
+CREATE TABLE users (
+	id INTEGER NOT NULL AUTO_INCREMENT, 
+	name VARCHAR(100) NOT NULL, 
+	email VARCHAR(150) NOT NULL, 
+	password_hash VARCHAR(255) NOT NULL, 
+	phone VARCHAR(20), 
+	role VARCHAR(20) NOT NULL, 
+	created_at DATETIME DEFAULT now(), 
+	PRIMARY KEY (id)
+)
+
+]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '127.0.0.1' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '127.0.0.1' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (1049, "Unknown database 'mediscan_db'")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '127.0.0.1' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Database creation error: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '127.0.0.1' ([WinError 10061] No connection could be made because the target machine actively refused it)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
